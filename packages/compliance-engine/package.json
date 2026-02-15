@@ -1,0 +1,18 @@
+{
+  "name": "@dashclaw/compliance",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "AI Agent Governance Compliance Kit - Map guardrails to regulatory frameworks",
+  "bin": {
+    "compliance": "./bin/compliance.js"
+  },
+  "scripts": {
+    "test": "node bin/compliance.js --help"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
